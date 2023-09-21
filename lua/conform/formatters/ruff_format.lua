@@ -1,3 +1,4 @@
+---@type conform.FileFormatterConfig
 return {
   meta = {
     url = "https://beta.ruff.rs/docs/",
@@ -13,6 +14,6 @@ return {
   stdin = true,
   cwd = require("conform.util").root_file({
     "pyproject.toml",
-    "ruff.conf",
+    "ruff.toml",
   }),
 }
