@@ -15,5 +15,6 @@ return {
   stdin = true,
   cwd = require("conform.util").root_file({
     "pyproject.toml",
+    "ruff.conf",
   }),
 }
